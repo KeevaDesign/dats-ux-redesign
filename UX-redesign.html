@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATS | Create Anything Forms Template</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/custom-enhancements.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Main Container -->
+    <main class="container-fluid py-4" role="main">
+        <div class="mb-4">
+            <h1>Anything Forms Template</h1>
+
+        </div>
+
+
+        <!-- Page Header with Auto-Save Status -->
+        <header class="page-header card mb-4">
+            <div class="card-body flex justify-content-between align-items-center">
+                <!-- Breadcrumb Navigation (Bootstrap Component) -->
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="/templates">Templates</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Create New</li>
+                    </ol>
+                </nav>
+                <div>
+                    <h1 class="h2 mb-2">Create Template</h1>
+                    <div class="auto-save-status" role="status" aria-live="polite">
+                        <span class="text-success">
+                            <i class="icon-check-circle"></i> All changes saved
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- Form Structure with Progressive Disclosure -->
+        <form id="templateForm" class="template-form" novalidate>
+
+            <!-- Section 1: Basic Information (Required) -->
+            <section class="form-section card mb-3" data-section="basic">
+                <header class="section-header card-header bg-primary-subtle" role="button" tabindex="0"
+                    aria-expanded="true" aria-controls="basicInfoContent">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="icon-chevron-down section-toggle" aria-hidden="true"></i>
+                            <div>
+                                <h2 class="h5 mb-0">1. Basic Information</h2>
+                                <p class="text-muted small mb-0">Template name, folder, and description</p>
+                            </div>
+                        </div>
+                        <span class="badge bg-success">Required</span>
+                    </div>
+                </header>
+
+                <div id="basicInfoContent" class="section-content card-body bg-light collapse show">
+
+                    <!-- Template Name Field -->
+                    <div class="mb-3">
+                        <label for="templateName" class="form-label">
+                            Template Name <span class="text-danger" aria-label="required">*</span>
+                        </label>
+                        <input type="text" class="form-control" id="templateName" name="templateName"
+                            placeholder="e.g., Car Camping Checklist" required aria-describedby="templateNameHelp"
+                            data-autosave="true">
+                        <div id="templateNameHelp" class="form-text">
+                            <i class="icon-info-circle"></i> Give your template a clear, descriptive name
+                        </div>
+                        <div class="invalid-feedback">
+                            Please provide a template name.
+                        </div>
+                    </div>
+
+                    <!-- Folder Selection -->
+                    <div class="mb-3">
+                        <label for="folderSelect" class="form-label">
+                            Folder <span class="text-danger" aria-label="required">*</span>
+                        </label>
+                        <select class="form-select" id="folderSelect" name="folder" required data-autosave="true">
+                            <option value="" selected>Select a folder...</option>
+                            <option value="tma">TMA</option>
+                            <option value="operations">Operations</option>
+                            <option value="safety">Safety</option>
+                        </select>
+                        <div class="invalid-feedback">
+                            Please select a folder.
+                        </div>
+                    </div>
+
+                    <!-- Description Field -->
+                    <div class="mb-3">
+                        <label for="description" class="form-label">Description</label>
+                        <textarea class="form-control" id="description" name="description" rows="3"
+                            placeholder="Describe what this template is for and when to use it"
+                            aria-describedby="descriptionHelp" data-autosave="true"></textarea>
+                        <div id="descriptionHelp" class="form-text">
+                            Help users understand the purpose of this template
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Display Settings (Optional) -->
+            <section class="form-section card mb-3" data-section="display">
+                <header class="section-header card-header" role="button" tabindex="0" aria-expanded="false"
+                    aria-controls="displaySettingsContent">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="icon-chevron-right section-toggle" aria-hidden="true"></i>
+                            <div>
+                                <h2 class="h5 mb-0">2. Display Settings</h2>
+                                <p class="text-muted small mb-0">Control how your form appears to users</p>
+                            </div>
+                        </div>
+                        <span class="badge bg-secondary">Optional</span>
+                    </div>
+                </header>
+
+                <div id="displaySettingsContent" class="section-content card-body bg-light collapse">
+                    <!-- Info Alert -->
+                    <div class="alert alert-info border-start border border-info" role="alert">
+                        <i class="icon-info-circle"></i>
+                        These settings control the visual presentation and user experience of your form
+                    </div>
+
+                    <!-- Toggle Switches -->
+                    <div
+                        class="setting-row d-flex justify-content-between align-items-center p-3 bg-white rounded border mb-3">
+                        <div>
+                            <label class="form-label mb-0" for="coverPageToggle">Cover Page</label>
+                            <p class="text-muted small mb-0">Show a cover page before the form starts</p>
+                        </div>
+                        <div class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" role="switch" id="coverPageToggle"
+                                data-autosave="true">
+                        </div>
+                    </div>
+
+                    <!-- Rating Style Select -->
+                    <div class="mb-3">
+                        <label for="ratingStyle" class="form-label">Rating Style</label>
+                        <select class="form-select" id="ratingStyle" name="ratingStyle" data-autosave="true">
+                            <option value="thumbs" selected>Thumbs Up & Thumbs Down</option>
+                            <option value="stars">5 Star Rating</option>
+                            <option value="numeric">Numeric Scale</option>
+                        </select>
+                        <div class="form-text">
+                            Recommended: Thumbs Up & Thumbs Down (easiest for users)
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- Section 3: Permission Controls (Optional) -->
+            <section class="form-section card mb-3" data-section="permissions">
+                <header class="section-header card-header" role="button" tabindex="0" aria-expanded="false"
+                    aria-controls="displaySettingsContent">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="icon-chevron-right section-toggle" aria-hidden="true"></i>
+                            <div>
+                                <h2 class="h5 mb-0">3. Permissions Control</h2>
+                                <p class="text-muted small mb-0">Who can view, edit and submit this form</p>
+                            </div>
+                        </div>
+                        <span class="badge bg-secondary">Optional</span>
+                    </div>
+                </header>
+
+                <div id="displaySettingsContent" class="section-content card-body bg-light collapse">
+                    <!-- Info Alert -->
+                    <!-- <div class="alert alert-info border-start border-4 border-info" role="alert">
+                        <i class="icon-info-circle"></i>
+                        These settings control the visual presentation and user experience of your form
+                    </div> -->
+
+                    <!-- Toggle Switches -->
+                    <div
+                        class="setting-row d-flex justify-content-between align-items-center p-3 bg-white rounded border mb-3">
+                        <div>
+                            <label class="form-label mb-0" for="coverPageToggle">Enable Public Access</label>
+                        </div>
+                        <div class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" role="switch" id="coverPageToggle"
+                                data-autosave="true">
+                        </div>
+                    </div>
+                    <div
+                        class="setting-row d-flex justify-content-between align-items-center p-3 bg-white rounded border mb-3">
+                        <div>
+                            <label class="form-label mb-0" for="coverPageToggle">Company Email Required</label>
+                        </div>
+                        <div class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" role="switch" id="coverPageToggle"
+                                data-autosave="true">
+                        </div>
+                    </div>
+                    <div
+                        class="setting-row d-flex justify-content-between align-items-center p-3 bg-white rounded border mb-3">
+                        <div>
+                            <label class="form-label mb-0" for="coverPageToggle">Allow Public Comments</label>
+                        </div>
+                        <div class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" role="switch" id="coverPageToggle"
+                                data-autosave="true">
+                        </div>
+                    </div>
+
+
+                </div>
+            </section>
+
+            <!-- Section 4: Advanced Options (For Power Users) -->
+            <section class="form-section card mb-3" data-section="advanced">
+                <header class="section-header card-header" role="button" tabindex="0" aria-expanded="false"
+                    aria-controls="advancedContent">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="icon-chevron-right section-toggle" aria-hidden="true"></i>
+                            <div>
+                                <h2 class="h5 mb-0">4. Advanced Options</h2>
+                                <p class="text-muted small mb-0">External completion, routing, and webhooks</p>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <span class="badge bg-warning text-dark">For Power Users</span>
+                            <span class="badge bg-secondary">Optional</span>
+                        </div>
+                    </div>
+                </header>
+
+                <div id="advancedContent" class="section-content card-body bg-light collapse">
+                    <div class="alert alert-warning border-start border border-warning" role="alert">
+                        <i class="icon-alert-triangle"></i>
+                        These settings are for advanced users. Most templates don't need these options.
+                    </div>
+                    <!-- Advanced options content -->
+                </div>
+            </section>
+
+            <!-- Action Bar -->
+            <footer class="action-bar card sticky-bottom">
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <button type="button" class="btn btn-link text-secondary">
+                        Cancel
+                    </button>
+                    <div class="d-flex gap-2">
+                        <button type="button" class="btn btn-outline-primary" id="previewBtn">
+                            <i class="icon-eye"></i> Preview
+                        </button>
+                        <button type="submit" class="btn btn-primary" id="saveBtn">
+                            <i class="icon-save"></i> Save & Continue
+                        </button>
+                    </div>
+                </div>
+            </footer>
+        </form>
+
+        <!-- Success Modal (Bootstrap Modal) -->
+        <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-body text-center p-4">
+                        <i class="icon-check-circle text-success display-1 mb-3"></i>
+                        <h3 id="successModalLabel" class="h4 mb-2">Template Saved Successfully!</h3>
+                        <p class="text-muted">What would you like to do next?</p>
+                    </div>
+                    <div class="modal-footer flex-column gap-2 border-0 p-4 pt-0">
+                        <button type="button" class="btn btn-primary w-100">
+                            <i class="icon-eye"></i> Preview Template
+                        </button>
+                        <button type="button" class="btn btn-outline-secondary w-100">
+                            <i class="icon-share"></i> Share with Team
+                        </button>
+                        <button type="button" class="btn btn-link text-secondary" data-bs-dismiss="modal">
+                            Continue Editing
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/template-form.js"></script>
+    <script src="js/auto-save.js"></script>
+</body>
+
+</html>

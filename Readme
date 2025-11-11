@@ -1,0 +1,76 @@
+# Bootstrap Components Used
+
+## Native Bootstrap Components
+
+1. Container/Grid
+   `container-fluid` , responsive layout
+
+2. Cards
+   `card`, `card-header`, `card-body`
+
+3. Forms
+   `form-control`, `form-select`, `form-label`
+
+4. Form Validation
+   `was-validated`, `invalid-feedback`
+
+5. Buttons
+   `btn`, `btn-primary`, `btn-outline-*`
+
+6. Badges
+   `badge`, `bg-success`, `bg-secondary`
+
+7. Alerts
+   `alert`, `alert-info`, `alert-warning`
+
+8. Breadcrumbs
+   `breadcrumb`, `breadcrumb-item`
+
+9. Modal
+   `modal`, `modal-dialog`
+
+10. Form Switches
+    `   form-check-switch`
+
+11. Collapse
+    `collapse`, `show`
+
+12. Utility
+    `d-flex`, `gap-*`, `mb-*`, `p-*`
+
+# What enhancements or libraries you'd need to see added
+
+See the css and js folder for the enhancements made.
+
+# Why you chose to build vs. buy vs. use Bootstrap
+
+### I choose Bootstrap + Enhancements
+
+    ✅ Team Familiarity, developers know it, no learning curve
+    ✅ Accessible by default (ARIA labels, keyboard navigation)
+    ✅ Mobile responsive out of the box
+    ✅ Browser compatible (IE11+, all modern browsers)
+    ✅ Well-documented (easy for junior devs)
+    ✅ Consistent styling (matches existing DATS system)
+    ✅ Cost Effectiveness, Bootstrap: Free
+
+## How a developer would actually build this
+
+    Phase 1: Setup
+    Phase 2: HTML Structure
+        - Copy semantic HTML structure from implementation guide
+        - Replace placeholder content with actual DATS data
+        - Add proper ARIA labels for accessibility
+        - Integrate with existing DATS navigation/header
+        - Test keyboard navigation (Tab, Enter, Space keys)
+        - Test screen reader compatibility (NVDA/JAWS)
+    Phase 3: Styling
+        - Create custom-enhancements.css
+        - Add section header hover states
+        - Style auto-save indicator
+        - Add smooth transitions/animations
+        - Test responsive breakpoints (mobile, tablet, desktop)
+        - Cross-browser testing (Chrome, Firefox, Safari, Edge)
+    Phase 4: JavaScript Functionality
+    Phase 5: Testing
+    Phase 6: Integration & Deployment
